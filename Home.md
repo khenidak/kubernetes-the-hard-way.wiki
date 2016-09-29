@@ -1,3 +1,6 @@
+Things to Do
+-------------
+
 * Python CLI syntax v. Node
 * Test Routing: 
     * 10.200.0.0/16 for pods
